@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Background Elements -->
+    <div class="floating-bg" id="floating-bg">
+    </div>
+
+    <!-- Screen 1: Envelope and Letter -->
+    <div id="envelope-screen" class="screen active">
+        <div class="instruction">Chạm vào phong bì để mở thư nhé! 💌</div>
+        <div class="envelope-wrapper">
+            <div id="envelope" class="envelope">
+                <div class="front flap"></div>
+                <div class="front pocket"></div>
+                <div class="letter">
+                    <div class="words line1"></div>
+                    <div class="words line2"></div>
+                    <div class="words line3"></div>
+                    <div class="words line4"></div>
+                    <div class="heart">❤️</div>
+                </div>
+            </div>
+        </div>
+        <!-- The actual readable letter that scales up -->
+        <div id="readable-letter" class="readable-letter">
+            <h1>Gửi chị yêu ❤️</h1>
+            <p>Chúc mừng sinh nhật chị!</p>
+            <p>Cảm ơn chị vì luôn là một người chị tuyệt vời, luôn mang đến sự quan tâm, yêu thương và những điều ấm áp. Em mong tuổi mới sẽ mang đến cho chị thật nhiều sức khỏe, niềm vui, hạnh phúc và may mắn.</p>
+            <p>Chúc mọi điều chị mong ước đều sẽ thành hiện thực, mỗi ngày đều ngập tràn tiếng cười và luôn có những người yêu thương ở bên cạnh.</p>
+            <p>Hãy luôn mỉm cười và tận hưởng một ngày sinh nhật thật ý nghĩa nhé!</p>
+            <p><strong>Chúc mừng sinh nhật chị! 🎂❤️</strong></p>
+            <p class="signature"><strong>Yêu chị rất nhiều!</strong></p>
+            <button id="next-btn" class="btn">Đến phần tiếp theo 🎂</button>
+        </div>
+    </div>
+
+    <!-- Screen 2: Cake and Candles -->
+    <div id="cake-screen" class="screen">
+        <div class="instruction">Hãy nhấn nút để thổi nến nhé! 🌬️</div>
+        
+        <div class="cake">
+            <div class="plate"></div>
+            <div class="layer layer-bottom"></div>
+            <div class="layer layer-middle"></div>
+            <div class="layer layer-top"></div>
+            <div class="icing"></div>
+            
+            <div class="drip drip1"></div>
+            <div class="drip drip2"></div>
+            <div class="drip drip3"></div>
+            <div class="drip drip4"></div>
+            <div class="drip drip5"></div>
+            
+            <div class="cream-puff puff1"></div>
+            <div class="cream-puff puff2"></div>
+            <div class="cream-puff puff3"></div>
+            <div class="cream-puff puff4"></div>
+            <div class="cream-puff puff5"></div>
+
+            <div class="cherry cherry1"></div>
+            <div class="cherry cherry2"></div>
+            <div class="cherry cherry3"></div>
+            <div class="cherry cherry4"></div>
+            <div class="cherry cherry5"></div>
+            
+            <div class="text">Happy Birthday</div>
+            
+            <div class="candles">
+                <!-- Candle 1 -->
+                <div class="candle candle1">
+                    <div class="flame" id="flame1"></div>
+                </div>
+                <!-- Candle 2 -->
+                <div class="candle candle2">
+                    <div class="flame" id="flame2"></div>
+                </div>
+                <!-- Candle 3 -->
+                <div class="candle candle3">
+                    <div class="flame" id="flame3"></div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="final-message" class="final-message hidden">
+            Tuổi mới thật rực rỡ nhé! 🎉
+        </div>
+        
+        <button id="blow-btn" class="btn blow-btn">Thổi nến 🌬️</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
